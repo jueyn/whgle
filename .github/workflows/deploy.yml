@@ -2,7 +2,7 @@ name: deploy
 
 on:
   workflow_run:
-    workflows: ["check"]
+    #workflows: ["check"]
     branches: [master]
     types:
       - completed
