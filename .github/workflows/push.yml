@@ -2,7 +2,8 @@ name: push
 
 on:
   workflow_run:
-    workflows: [deploy]
+    #workflows: [deploy]
+    workflows: [check]
     branches: [master]
     types:
       - completed
